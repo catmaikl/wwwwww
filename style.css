@@ -1,0 +1,88 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #2e2e2e;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #222;
+    border-radius: 10px;
+    box-shadow: 0 0 20px #000;
+    padding: 30px;
+}
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.hand {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.card {
+    width: 80px;
+    height: 120px;
+    background: #fff;
+    color: #222;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #0005;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5em;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    user-select: none;
+}
+.card.selected {
+    border: 2px solid #e91e63;
+    box-shadow: 0 0 12px #e91e63;
+    transform: translateY(-10px);
+}
+#controls {
+    text-align: center;
+    margin-bottom: 20px;
+}
+button {
+    background: #e91e63;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 1em;
+    margin: 0 10px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+button:disabled {
+    background: #888;
+    cursor: not-allowed;
+}
+#info {
+    text-align: center;
+    font-size: 1.2em;
+    margin-top: 10px;
+}
+
+#lobby {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#lobby input {
+    padding: 8px;
+    margin: 0 6px 8px 6px;
+    border-radius: 4px;
+    border: 1px solid #444;
+}
+
+#opponent-hand { margin-bottom: 8px; opacity: 0.95 }
+
+@media (max-width: 480px) {
+    .card { width: 60px; height: 90px; font-size: 1.1em }
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Five Card Draw Poker Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Five Card Draw Poker</h1>
+        <div id="lobby">
+            <input id="name" placeholder="Ваше имя" />
+            <input id="room" placeholder="ID комнаты" />
+            <button id="create-room">Создать комнату</button>
+            <button id="join-room">Присоединиться</button>
+            <div id="lobby-info"></div>
+        </div>
+
+        <div id="game-area" style="display:none;">
+            <div id="opponent-hand" class="hand"></div>
+            <div id="player-hand" class="hand"></div>
+            <div id="controls">
+                <button id="deal-btn">Раздать карты</button>
+                <button id="draw-btn" disabled>Обменять выбранные</button>
+            </div>
+            <div id="info"></div>
+        </div>
+    </div>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
